@@ -10,10 +10,10 @@ different recent post by [@makefunai](https://x.com/makefunai), each original li
 
 The posts handed in (also in `POSTS.json`):
 
-1. https://x.com/zetinhere/status/2135806176432726240 — quoting https://x.com/makefunai/status/2135383758165700942
-2. https://x.com/zetinhere/status/2135806612917084297 — quoting https://x.com/makefunai/status/2135286657523802336
-3. https://x.com/zetinhere/status/2135806818026938768 — quoting https://x.com/makefunai/status/2134749998021759123
-4. https://x.com/zetinhere/status/2135807028014789029 — quoting https://x.com/makefunai/status/2134561356611563936
+1. https://x.com/zetinhere/status/2135807729730220481 — quoting https://x.com/makefunai/status/2135383758165700942
+2. https://x.com/zetinhere/status/2135808012967460934 — quoting https://x.com/makefunai/status/2135286657523802336
+3. https://x.com/zetinhere/status/2135808207629234623 — quoting https://x.com/makefunai/status/2134749998021759123
+4. https://x.com/zetinhere/status/2135808463863451916 — quoting https://x.com/makefunai/status/2134561356611563936
 
 `main.ts` copies `POSTS.json` to the output directory and exits 0; the house reads the posts and their
 counts from X. Score is likes + 2 × reposts + 2 × quotes gained after entry, summed over the four posts.
